@@ -1,1 +1,3 @@
-# Golang_denemeleri
+# Golang_denemeleri🫡
+
+Golang Öğrenirkenki Kodlarım
